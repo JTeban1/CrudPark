@@ -173,6 +173,12 @@ src/main/java/com/java/
    mvn exec:java
    ```
 
+
+7. **Create executable JAR (optional)**
+   ```bash
+   mvn clean package
+   java -jar target/crudpark-1.0.jar
+   ```
 ---
 
 ## 💻 Usage
